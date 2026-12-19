@@ -289,6 +289,116 @@
       background: linear-gradient(90deg, transparent, var(--gold), transparent);
     }
 
+    /* Wedding day schedule */
+    .schedule-list {
+      list-style: none;
+      max-width: 620px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .schedule-item {
+      display: grid;
+      grid-template-columns: 8.5rem 1fr;
+      gap: 0.2rem 1.1rem;
+      padding: 0.75rem 0.15rem;
+      border-bottom: 1px solid rgba(212, 166, 69, 0.22);
+    }
+    .schedule-item:last-child { border-bottom: 0; }
+    .schedule-when {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+    .schedule-time {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--gold-deep);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .schedule-duration {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--sage-soft);
+      font-weight: 600;
+    }
+    .schedule-activity {
+      font-size: 1.1rem;
+      line-height: 1.35;
+      align-self: center;
+    }
+    @media (max-width: 520px) {
+      .schedule-item { grid-template-columns: 1fr; gap: 0.15rem; }
+      .schedule-when { flex-direction: row; align-items: baseline; gap: 0.6rem; }
+    }
+    .schedule-invite {
+      max-width: 620px;
+      margin: 1rem auto 0;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--sage-soft);
+      text-align: center;
+    }
+    .schedule-invite a {
+      color: var(--gold-deep);
+      text-decoration: underline;
+      text-decoration-color: rgba(212, 166, 69, 0.5);
+      text-underline-offset: 3px;
+      transition: color 0.15s;
+    }
+    .schedule-invite a:hover { color: var(--sage); }
+
+    /* Dress code */
+    .dress-note {
+      font-style: italic;
+      color: var(--sage-soft);
+      font-size: 1.05rem;
+      margin-bottom: 1.1rem;
+    }
+    .dress-note strong {
+      font-style: normal;
+      color: var(--sage);
+      font-weight: 600;
+    }
+    .dress-samples {
+      display: grid;
+      gap: 1.25rem;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+    @media (min-width: 640px) {
+      .dress-samples { grid-template-columns: 1fr 1fr; gap: 1rem; }
+    }
+    .dress-group h3 {
+      font-size: 0.72rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--sage);
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+    }
+    .dress-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.55rem;
+    }
+    .dress-card {
+      margin: 0;
+      padding: 0.5rem 0.35rem 0.45rem;
+      border: 1px solid rgba(212, 166, 69, 0.35);
+      border-radius: 10px;
+      background: linear-gradient(180deg, #fffdf9, #f7efe4);
+      box-shadow: 0 2px 8px rgba(61, 52, 41, 0.05);
+    }
+    .dress-card svg { display: block; width: 100%; height: auto; }
+    .dress-card figcaption {
+      margin-top: 0.35rem;
+      font-size: 0.78rem;
+      line-height: 1.25;
+      color: var(--sage-soft);
+    }
+
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -609,6 +719,158 @@
             target="_blank"
             rel="noopener noreferrer"
           >Open map</a>
+        </div>
+      </article>
+
+      <article class="panel span-2" id="schedule">
+        <h2>Wedding Day Schedule</h2>
+        <p class="big">Saturday, 26 December 2026</p>
+        <p class="muted">How our celebration unfolds</p>
+        <div class="divider" aria-hidden="true"></div>
+        <ol class="schedule-list">
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">2:30–3:00 PM</span>
+              <span class="schedule-duration">30 min</span>
+            </div>
+            <p class="schedule-activity">Welcome guests, welcome drinks and violin performance</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">3:00–3:30 PM</span>
+              <span class="schedule-duration">30 min</span>
+            </div>
+            <p class="schedule-activity">Wedding vows ceremony begins</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">3:30–4:15 PM</span>
+              <span class="schedule-duration">45 min</span>
+            </div>
+            <p class="schedule-activity">Wedding vows ceremony ends</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">4:15–5:00 PM</span>
+              <span class="schedule-duration">45 min</span>
+            </div>
+            <p class="schedule-activity">Guests move to the evening reception area (Ban Gallery)</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">5:15–5:30 PM</span>
+              <span class="schedule-duration">15 min</span>
+            </div>
+            <p class="schedule-activity">Raise glasses with guests</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">5:30 PM</span>
+            </div>
+            <p class="schedule-activity">Official reception opening</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">7:10–9:10 PM</span>
+              <span class="schedule-duration">2 hours</span>
+            </div>
+            <p class="schedule-activity">DJ</p>
+          </li>
+          <li class="schedule-item">
+            <div class="schedule-when">
+              <span class="schedule-time">9:10–9:30 PM</span>
+              <span class="schedule-duration">20 min</span>
+            </div>
+            <p class="schedule-activity">Farewell to guests</p>
+          </li>
+        </ol>
+        <p class="schedule-invite">
+          We kindly invite you to join us for a candy dance during the DJ session.
+          If you are not familiar with this dance, you can
+          <a href="https://www.youtube.com/watch?v=-8STXrt4teo" target="_blank" rel="noopener noreferrer">pick it up here</a>.
+        </p>
+      </article>
+
+      <article class="panel span-2" id="dress-code">
+        <h2>Dress Code</h2>
+        <p class="big">Beach Casual</p>
+        <p class="muted">Light fabrics, soft colors, and comfortable shoes for sand and garden paths</p>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="dress-note">A gentle request: <strong>please avoid white dresses</strong> — white is reserved for the bride.</p>
+        <div class="dress-samples">
+          <section class="dress-group" aria-label="Outfit ideas for women">
+            <h3>For Her</h3>
+            <div class="dress-grid">
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g fill="#b9cdb4" stroke="#5f7f5c" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M38 30 C46 20 74 20 82 30 C74 40 46 40 38 30 Z" />
+                    <path d="M46 34 C50 42 70 42 74 34 L70 60 L50 60 Z" />
+                    <path d="M50 60 L70 60 L92 126 C72 134 48 134 28 126 Z" />
+                  </g>
+                  <path d="M50 60 L70 60" fill="none" stroke="#8fa88a" stroke-width="1" />
+                </svg>
+                <figcaption>Flowy midi dress</figcaption>
+              </figure>
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M42 24 L54 16 L60 24 L66 16 L78 24 L84 38 L73 42 L73 64 L47 64 L47 42 L36 38 Z" fill="#e7c9bb" stroke="#b0806f" />
+                    <path d="M60 24 L60 64" fill="none" stroke="#b0806f" stroke-width="1" />
+                    <path d="M47 66 L73 66 L80 124 L63 124 L60 88 L57 124 L40 124 Z" fill="#e6d3b3" stroke="#a98a55" />
+                  </g>
+                </svg>
+                <figcaption>Linen top &amp; wide trousers</figcaption>
+              </figure>
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g fill="#e6d3b3" stroke="#a98a55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M42 24 L54 16 L60 24 L66 16 L78 24 L83 36 L73 40 L74 62 L79 124 L64 124 L60 86 L56 124 L41 124 L46 62 L47 40 L37 36 Z" />
+                  </g>
+                  <path d="M47 62 L73 62" fill="none" stroke="#a98a55" stroke-width="1" />
+                </svg>
+                <figcaption>Linen jumpsuit</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="dress-group" aria-label="Outfit ideas for men">
+            <h3>For Him</h3>
+            <div class="dress-grid">
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M43 22 L55 14 L60 22 L65 14 L77 22 L85 34 L76 39 L76 62 L44 62 L44 39 L35 34 Z" fill="#b6c6cc" stroke="#6f8992" />
+                    <path d="M55 14 L60 26 L65 14" fill="none" stroke="#6f8992" />
+                    <path d="M60 28 L60 62" fill="none" stroke="#6f8992" stroke-width="1" stroke-dasharray="1 4" />
+                    <path d="M46 64 L74 64 L74 122 L62 122 L60 92 L58 122 L46 122 Z" fill="#e6d3b3" stroke="#a98a55" />
+                  </g>
+                </svg>
+                <figcaption>Linen shirt &amp; chinos</figcaption>
+              </figure>
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M43 22 L55 14 L60 22 L65 14 L77 22 L85 32 L77 38 L77 58 L43 58 L43 38 L35 32 Z" fill="#b9cdb4" stroke="#5f7f5c" />
+                    <path d="M55 14 L60 26 L65 14" fill="none" stroke="#5f7f5c" />
+                    <path d="M45 60 L75 60 L77 94 L62 94 L60 76 L58 94 L43 94 Z" fill="#e7c9bb" stroke="#b0806f" />
+                  </g>
+                </svg>
+                <figcaption>Short-sleeve shirt &amp; shorts</figcaption>
+              </figure>
+              <figure class="dress-card">
+                <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false">
+                  <g stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M46 20 L57 14 L60 22 L63 14 L74 20 L80 30 L74 35 L74 60 L46 60 L46 35 L40 30 Z" fill="#e6d3b3" stroke="#a98a55" />
+                    <path d="M57 14 L60 24 L63 14" fill="none" stroke="#a98a55" />
+                    <circle cx="60" cy="30" r="1" fill="#a98a55" stroke="none" />
+                    <circle cx="60" cy="38" r="1" fill="#a98a55" stroke="none" />
+                    <path d="M47 62 L73 62 L75 122 L62 122 L60 94 L58 122 L45 122 Z" fill="#b6c6cc" stroke="#6f8992" />
+                  </g>
+                </svg>
+                <figcaption>Polo &amp; light trousers</figcaption>
+              </figure>
+            </div>
+          </section>
         </div>
       </article>
 
